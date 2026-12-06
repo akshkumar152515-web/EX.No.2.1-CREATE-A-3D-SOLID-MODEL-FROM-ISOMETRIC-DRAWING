@@ -1,5 +1,5 @@
 # EX.No.2.1  CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date:
+## Date:6-12-2026
 
 ## AIM
 To create a 3Dmodel from the given isometric drawing using fusion 360 tool. 
@@ -12,65 +12,43 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## PROCEDURE
 
- ### STEP-1:  Start the sketch command
+1.Start a Create Sketch on the Top (XY) Plane. Use the 2-Point Rectangle tool to draw a base measuring 100 mm wide by 30 mm deep . Finish the sketch and use Extrude to pull it upward to a height of 50 mm.
 
-   Select Sketch > Create Sketch.
+<img width="457" height="215" alt="Screenshot 2026-11-30 183612" src="https://github.com/user-attachments/assets/22047550-daad-4fcc-93e4-7b47f09cdbc0" />
 
- ### STEP-2:  Select the Sketch Plane
+2.Add the Top Trim Plate
+Notice the 10 mm horizontal seam line running all the way around the upper section of the body. Select the top face of 50 mm block, start a new sketch, and  draw a matching 100 mm × 30 mm rectangle. Extrude this upward by 10 mm as a Join operation so the total body height is now 60 mm.
 
-   Select the Front (XZ) Plane
+3.Build the Front Camera Lens
+Start a Create Sketch on the large Front vertical face of the camera. Draw a Center Diameter Circle with a diameter of 50 mm . Position the center of the circle near the middle of the front face  (centered horizontally at 50 mm from the side, and vertically centered around 30 mm from the bottom). Finish the sketch and Extrude (E) the circle outward by 20 mm.
 
-### STEP-3: Create a Rectangle 
+<img width="627" height="680" alt="Screenshot 2026-12-06 140441" src="https://github.com/user-attachments/assets/7021fa39-5a05-467d-8215-efa4ef322fa2" />
 
-   1.	Select Sketch > Rectangle > Center Rectangle.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the rectangle.
-   4.	Type the Tab button and enter the values 100 mm and 60mm for the width and height respectively.
-   5.	Click again to place the rectangle.
-   6.	Click Finish Sketch after completing.
+4.Create the Central Viewfinder Housing
+Start a sketch on the very top face of the camera.
 
- ### STEP-4: Extrude Rectangle in XZ Plane
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 30mm. 
-   5.	Press ENTER to accept the value.
+Use the Dimension tool to place it 35 mm from the right edge and 15 mm from the left edge, making the base 30 mm wide .
+Extrude this rectangle upward by 10 mm.
 
- ### STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
- ### STEP-6: Select the Sketch Plane
-   Select the FRON SURFACE of rectangular block 
- ### STEP-7: Create a CIRCLE 
-   1.	Select Sketch >CIRCLE  > CENTER CIRCLE.
-   2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-   3.	Click once to begin placing the CIRCLE.
-   4.	Type the Tab button and enter the value DIA 100mm .
-   5.	Click again to place the circle.
-   6.	Click Finish Sketch after completing.
+To get that 45° sloped front face, select the Modify - Chamfer tool, click the top-front horizontal edge of this new block, set the type to Distance and Angle, and enter 10 mm with a 45° angle.
 
- ### STEP-8:  Extrude CIRCLE 
-   1.	Select Extrude.
-   2.	Select the Rectangle sketch.
-   3.	Click again to place the value.
-   4.	Type in the value of 20mm. 
-   5.	Press ENTER to accept the value.
+5.Start another sketch on the top face of the camera, to the right of the viewfinder. Draw a Center Diameter Circle with a diameter of 20 mm. Use Sketch Dimension  to lock its center 15 mm from the right edge and 15 mm from the back edge (centering it across the 30 mm depth). Finish the sketch and Extrude it upward by 5 mm.
 
- ### STEP-9: Start the sketch command
-   Select Sketch > Create Sketch.
+6.Add the Left-Side Flash/Shoe Mount
+Finally, stay on that same top face on the left side. Draw a 15 mm × 15 mm square. Dimension it so there is a 15 mm gap between this square and the viewfinder, and align it neatly on the left side (centered across the 30 mm depth, leaving 7.5 mm on the front and back). Finish the sketch and Extrude the square upward by 5 mm.
+
+<img width="512" height="615" alt="Screenshot 2026-12-06 140809" src="https://github.com/user-attachments/assets/835d7d0a-faf6-4fc4-afc9-6af4dffb8985" />
+
+7.Then click from design and mark the dimensions.
    
- ### STEP-10: Select the Sketch Plane
-   Select the TOP SURFACE OF RECTANGLE.
-   
- ### STEP-11: Create a line
-	1.Select Line command.
-	2. Draw the projections in the diagram 
-	3. Click Finish Sketch.
-	4. extrude the sketch.
 
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
+
+<img width="987" height="700" alt="Screenshot 2026-12-06 135652" src="https://github.com/user-attachments/assets/83a7786b-0d87-49ad-9008-4f56d8e42a42" />
 
 ## OUTPUT
+
+<img width="957" height="850" alt="Screenshot 2026-12-06 141033" src="https://github.com/user-attachments/assets/d1ad2bbb-0c42-4823-ac29-84f0bc75914c" />
 
 ## RESULT: 
  Thus, the 3D model is created from given isometric drawing.
